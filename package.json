@@ -1,0 +1,24 @@
+{
+    "name": "gym-finder",
+    "version": "1.0.0",
+    "description": "GymFinder - Full-stack MERN app for finding and listing gyms",
+    "scripts": {
+        "dev": "concurrently \"npm run server\" \"npm run client\"",
+        "server": "cd server && npm run dev",
+        "client": "cd client && npm run dev",
+        "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+        "build": "cd client && npm run build"
+    },
+    "keywords": [
+        "gym",
+        "finder",
+        "mern",
+        "react",
+        "nodejs"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
